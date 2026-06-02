@@ -1,0 +1,25 @@
+{
+  "name": "day02",
+  "version": "1.0.0",
+  "description": "<!-- Package.json -->\r What your project needs (dependencies).\r How to run your project (scripts).\r Basic details about your project (name, version, description).",
+  "homepage": "https://github.com/ArunCode1980/React-02#readme",
+  "bugs": {
+    "url": "https://github.com/ArunCode1980/React-02/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ArunCode1980/React-02.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "react.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "parcel": "^2.16.4",
+    "react": "^19.2.7",
+    "reactdom": "^2.0.0"
+  }
+}
